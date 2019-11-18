@@ -1,6 +1,6 @@
 Welcome to the ipython-8idiuser wiki!
 
-Here's a command to scan the same sample *z* axis (so that we can line things up):
+Here's a command to scan the sample *z* axis (so that we can line things up):
 
 ```
 RE(bp.rel_scan([scaler1,lakeshore],samplestage.z,-0.2, 0.4, 21))
