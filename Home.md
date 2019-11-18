@@ -23,4 +23,7 @@ get_ipython().run_line_magic('mov', 'samplestage.z bec.peaks["cen"]["pind4"]')
 ```
 
 
+You can put all these actions together with this command:
+
+    RE(lineup_and_center("pind4", samplestage.z, -0.2, 0.4, 21, 0.1))
 
