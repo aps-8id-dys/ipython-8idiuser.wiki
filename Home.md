@@ -27,3 +27,22 @@ You can put all these actions together with this command:
 
     RE(lineup_and_center("pind4", samplestage.z, -0.2, 0.4, 21, 0.1))
 
+where that command also lets you set the count time:
+
+```
+In [4]: lineup_and_center?                                                                                            
+Signature:
+lineup_and_center(
+    counter,
+    motor,
+    minus,
+    plus,
+    npts,
+    time_s=0.1,
+    peak_factor=4,
+    width_factor=0.8,
+    _md={},
+)
+Docstring:
+lineup and center a given axis, relative to current position
+```
