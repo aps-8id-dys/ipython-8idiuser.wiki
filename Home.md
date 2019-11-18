@@ -2,6 +2,7 @@ Welcome to the ipython-8idiuser wiki!
 
 ## Table of Contents
 
+* [Cheat Sheet](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/Cheat-Sheet)
 * [Fly Scans](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/Fly-Scan)
 
 ### Other Notes
