@@ -1,5 +1,11 @@
 Welcome to the ipython-8idiuser wiki!
 
+## Table of Contents
+
+* [Fly Scans](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/Fly-Scan)
+
+### Other Notes
+
 Here's a command to scan the sample *z* axis (so that we can line things up):
 
 ```
