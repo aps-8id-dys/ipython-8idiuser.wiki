@@ -15,3 +15,4 @@ Note: If you look at the console log file, that same command shows up like this:
 ```
 get_ipython().run_line_magic('mov', 'samplestage.z bec.peaks["cen"]["pind4"]')
 ```
+
