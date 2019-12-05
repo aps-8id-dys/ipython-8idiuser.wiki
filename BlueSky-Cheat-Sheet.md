@@ -1,8 +1,3 @@
-## Table of Contents
-
-* [Cheat Sheet](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/Cheat-Sheet)
-
-### Other Notes
 
 Here's a command to scan the sample *z* axis (so that we can line things up):
 
