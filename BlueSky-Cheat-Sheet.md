@@ -7,27 +7,26 @@ bluesky8IDI
 ![Image1](https://user-images.githubusercontent.com/48140482/70270782-b8a4c600-176a-11ea-9083-da86a2f5f201.png)
 ![Image2](https://user-images.githubusercontent.com/48140482/70270781-b8a4c600-176a-11ea-8cbd-719917cf7c64.png)
 
-
-Show all motors:
+Names for all motor:
 ```
 wa motor
 ```
 
-Show all counters/scalers:
+Names for all counter:
 ```
-wa counters
+wa counter
 ```
-
 Move *sam z* (Sample height) to 0.1:
 ```  
-mov samplestage.z 
 
-
-Scan sample z (height stage):
-
-
+Move samplestage.z (height of sample, referred to as samz from here on) to 0.1 (mm):
 ```
-RE(bp.rel_scan([scaler1,lakeshore],samplestage.z,-0.2, 0.4, 21))
+mov samplestage.z 0.1
+```
+
+Scan samz from -0.2 to 0.4, 21 points, plotting only readout on pind4 (PIN diode for measuring transmitted x-ray intensity from samples)
+```
+RE(bp.rel_scan([pind4,lakeshore],samplestage.z,-0.2, 0.4, 21))
 ```
 
 Here's the (ipython) command to move to the centroid (assuming that scan was successful):
