@@ -1,0 +1,52 @@
+
+Start Bluesky:
+Open any terminal and type 
+```
+bluesky8IDI
+```
+![Image1](https://user-images.githubusercontent.com/48140482/70270782-b8a4c600-176a-11ea-9083-da86a2f5f201.png)
+![Image2](https://user-images.githubusercontent.com/48140482/70270781-b8a4c600-176a-11ea-8cbd-719917cf7c64.png)
+
+Names for all motor:
+```
+wa motor
+```
+
+Names for all counter:
+```
+wa counter
+```
+
+List details on motor *samplestage.z* (works for scans and macros too)
+```
+samplestage.z?
+```
+
+Move samplestage.z (height of sample, referred to as samz from here on) to 0.1 (mm):
+```
+mov samplestage.z 0.1
+```
+
+Move pind4 into the beam (pind4 is the PIN diode downstream of the sample. Used for sample alignment):
+```
+move_pind4z_in()
+```
+
+Move pind4 out of the beam (After the alignment and before commencing image acquisition):
+```
+move_pind4z_out()
+```
+
+Count all scalers for 1 second:
+```
+ct
+```
+
+Calculate x-ray flux based on results from `ct`
+
+
+Scan samz from -0.2 to 0.4, 21 points, plotting only pind4
+```
+RE(bp.rel_scan([pind4,lakeshore],samplestage.z,-0.2, 0.4, 21))
+```
+
