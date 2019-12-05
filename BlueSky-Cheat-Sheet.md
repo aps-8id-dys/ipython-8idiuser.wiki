@@ -1,3 +1,17 @@
+Show all motors:
+```
+wa
+```
+
+Show all counters/scalers:
+```
+wa counters
+```
+
+Move *sam z* (Sample height) to 0.1:
+```  
+mov samplestage.z 
+
 
 Scan sample z (height stage):
 
