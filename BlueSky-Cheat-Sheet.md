@@ -16,8 +16,6 @@ Names for all counter:
 ```
 wa counter
 ```
-Move *sam z* (Sample height) to 0.1:
-```  
 
 Move samplestage.z (height of sample, referred to as samz from here on) to 0.1 (mm):
 ```
