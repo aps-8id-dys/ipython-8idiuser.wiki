@@ -1,5 +1,6 @@
 
-Here's a command to scan the sample *z* axis (so that we can line things up):
+Scan sample z (height stage):
+
 
 ```
 RE(bp.rel_scan([scaler1,lakeshore],samplestage.z,-0.2, 0.4, 21))
