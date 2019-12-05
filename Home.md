@@ -1,7 +1,7 @@
 
 Welcome to the ipython-8idiuser wiki!
 
-![image](https://github.com/qzhang234/Image_Repo/issues/2#issue-533572603)
+![image](https://user-images.githubusercontent.com/48140482/70269985-09b3ba80-1769-11ea-9505-7a0feb5623de.jpeg)
 
 ## Table of Contents
 
