@@ -49,6 +49,6 @@ lineup and center a given axis, relative to current position
 ```
 
 Test adding image:
-[image](https://user-images.githubusercontent.com/48140482/70269254-a37a6800-1767-11ea-934c-fa9e93f34476.png)
+![image](https://user-images.githubusercontent.com/48140482/70269254-a37a6800-1767-11ea-934c-fa9e93f34476.png)
 
 
