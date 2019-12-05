@@ -1,7 +1,10 @@
 
 Welcome to the ipython-8idiuser wiki!
 
+![image](https://github.com/qzhang234/Image_Repo/issues/2#issue-533572603)
 
-![image](https://user-images.githubusercontent.com/48140482/70269254-a37a6800-1767-11ea-934c-fa9e93f34476.png)
+## Table of Contents
+
+* [Cheat Sheet](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/Cheat-Sheet)
 
 
