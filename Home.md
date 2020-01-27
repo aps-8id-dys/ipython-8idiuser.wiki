@@ -24,6 +24,8 @@ All user-defined macros are located in:
 /user/
 ```
 
+To load the macros located in ```user```
+
 
 ## Table of Contents
 
