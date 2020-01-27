@@ -2,7 +2,7 @@
 ## Welcome To The Ipython-8idiuser Wiki!
 
 ![image](https://user-images.githubusercontent.com/48140482/70269985-09b3ba80-1769-11ea-9505-7a0feb5623de.jpeg)
-![image](https://user-images.githubusercontent.com/48140482/73208685-7f565a00-410c-11ea-8707-bdd6b9a209b3.png)
+![image](https://user-images.githubusercontent.com/48140482/73209446-e0326200-410d-11ea-8eb5-ee9566c212ce.png)
 
 Bluesky on 8-ID-I is installed at: 
 ```
