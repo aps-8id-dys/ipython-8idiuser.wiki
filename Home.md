@@ -8,6 +8,21 @@ Bluesky on 8-ID-I is installed at:
 /home/beams/8IDIUSER/.ipython-bluesky
 ```
 
+To start Bluesky, open any terminal and type:
+```
+bluesky8IDI
+```
+
+All start-up files are located in:
+```
+/profile_bluesky/startup/
+```
+
+All user-defined macros are located in:
+```
+/user/
+```
+
 
 ## Table of Contents
 
