@@ -5,6 +5,6 @@
 
 ## Table of Contents
 
-* [BlueSky Cheat Sheet](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/BlueSky-Cheat-Sheet)
+* [BlueSky Basic Command](https://github.com/aps-8id-trr/ipython-8idiuser/wiki)
 
 
