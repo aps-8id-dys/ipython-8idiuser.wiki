@@ -45,6 +45,12 @@ ct
 Calculate x-ray flux based on results from `ct`
 
 
+Set count time for scalers (including pind4):
+
+```
+scaler1.preset_time_put(0.2)
+```
+
 Scan samz from -0.2 to 0.4, 21 points, plotting only pind4
 ```
 RE(bp.rel_scan([pind4,lakeshore],samplestage.z,-0.2, 0.4, 21))
