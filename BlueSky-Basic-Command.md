@@ -37,6 +37,8 @@ Move pind4 out of the beam (After the alignment and before commencing image acqu
 move_pind4z_out()
 ```
 
+(Notice: ```pre_align()``` and ```post_align()``` will also work
+
 Count all scalers for 1 second:
 ```
 ct
