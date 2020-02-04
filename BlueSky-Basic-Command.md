@@ -56,3 +56,7 @@ Scan samz from -0.2 to 0.4, 21 points, plotting only pind4
 RE(bp.rel_scan([pind4,lakeshore],samplestage.z,-0.2, 0.4, 21))
 ```
 
+Change Q map file (e.g. for Rigaku):
+```
+rigaku.qmap_file='qzhang_whatever.h5'
+```
