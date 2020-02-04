@@ -42,7 +42,10 @@ Count all scalers for 1 second:
 ct
 ```
 
-Calculate x-ray flux based on results from `ct`
+Calculate x-ray flux based on results from `ct` (e.g. pind4):
+```
+flux pind4 100000
+```
 
 
 Set count time for scalers (including pind4):
