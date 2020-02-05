@@ -65,3 +65,8 @@ Change Q map file (e.g. for Rigaku):
 ```
 rigaku.qmap_file='qzhang_whatever.h5'
 ```
+
+Move center of si4 to the peak position on pind4 scan:
+```
+mov si4.hcen bec.peaks.cen['pind4']
+```
