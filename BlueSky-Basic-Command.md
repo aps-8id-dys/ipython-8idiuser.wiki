@@ -53,7 +53,7 @@ flux(pind4, 100000)
 Set count time for scalers (including pind4):
 
 ```
-scaler1.preset_time_put(0.2)
+scaler1.preset_time.put(0.2)
 ```
 
 Scan samz from -0.2 to 0.4, 21 points, plotting only pind4
