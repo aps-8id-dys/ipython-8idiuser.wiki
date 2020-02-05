@@ -46,7 +46,7 @@ ct
 
 Calculate x-ray flux based on results from `ct` (e.g. pind4):
 ```
-flux pind4 100000
+flux(pind4, 100000)
 ```
 
 
