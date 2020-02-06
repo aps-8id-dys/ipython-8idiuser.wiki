@@ -57,31 +57,5 @@ Scan samz from -0.2 to 0.4, 21 points, plotting only pind4
 RE(bp.rel_scan([pind4,lakeshore],samplestage.z,-0.2, 0.4, 21))
 ```
 
-Change Q map file (e.g. for Rigaku):
-```
-rigaku.qmap_file='qzhang_whatever.h5'
-```
-
-Move center of si4 to the peak position on pind4 scan:
-```
-mov si4.hcen bec.peaks.cen['pind4']
-```
-
-Change temperature (te):
-```
-mov lakeshore.loop1.target 16 
-```
-
-Wait for 200 s or till temperature settles:
-```
-RE(lakeshore.loop1.wait_until_settled(timeout=25))
-```
-
-Change tolerance on temperature settlement to +/- 0.2:
-```
-mov lakeshore.loop1.tolerance 0.2
-```
-
-
 
 
