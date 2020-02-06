@@ -10,11 +10,8 @@ To start Bluesky, open any terminal and type: ```bluesky8IDI```
 
 All start-up files are located in: ```/profile_bluesky/startup/```
 
-All user-defined macros are located in: ```/user/```. To load macros, type ```%run -i User_Macro.py``` in Bluesky. That will load all functions listed in ```User_Macro.py``` into Bluesky. Users can then call the functions in Bluesky.
+All user-defined macros are located in: ```/user/```. To load macros, type ```%run -m User_Macro.py``` in Bluesky. That will load all functions listed in ```User_Macro.py``` into Bluesky. Users can then call the functions in Bluesky.
 
 
-## Table of Contents
-
-* [BlueSky Basic Command](https://github.com/aps-8id-trr/ipython-8idiuser/wiki/BlueSky-Basic-Command)
 
 
