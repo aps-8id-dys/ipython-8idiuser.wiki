@@ -53,5 +53,5 @@ Use `align_x??` to show the source code including the full path and default valu
 
 ## Run the Scan Defined in the Bluesky Plan
 
-![image](https://user-images.githubusercontent.com/48140482/83468936-e16cf600-a443-11ea-82d1-a90cb49810a3.png)
+![image](https://user-images.githubusercontent.com/48140482/83469009-18430c00-a444-11ea-9364-af8a4d57fc6a.png)
 
