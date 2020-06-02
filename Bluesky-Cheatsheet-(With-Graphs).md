@@ -39,6 +39,8 @@ Use `align_x??` to show the source code including the full path and default valu
 
 ## Align Stage in Z Using Default Values
 
+`mov samplestage.z 0`
+
 `RE(align_z())` 
 
 ## Finish Alignment and Enter Acquisition Mode
