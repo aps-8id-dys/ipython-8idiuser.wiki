@@ -2,7 +2,7 @@
 
 `bluesky8IDI`
 
-![image](https://user-images.githubusercontent.com/48140482/83467263-057a0880-a43f-11ea-80cb-b90bfc0fa280.png)
+![image](https://user-images.githubusercontent.com/48140482/83467893-d49ad300-a440-11ea-924d-27f5740209c4.png)
 ![image](https://user-images.githubusercontent.com/48140482/83465393-67377400-a439-11ea-8826-6a92023eb6a5.png)
 
 ## Enter Alignment Mode
