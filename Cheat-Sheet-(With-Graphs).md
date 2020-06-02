@@ -1,0 +1,46 @@
+## Start Bluesky
+
+`bluesky8IDI`
+
+![image](https://user-images.githubusercontent.com/48140482/83467263-057a0880-a43f-11ea-80cb-b90bfc0fa280.png)
+![image](https://user-images.githubusercontent.com/48140482/83465393-67377400-a439-11ea-8826-6a92023eb6a5.png)
+
+## Enter Alignment Mode
+
+`pre_align()` (Only once)
+
+## Move X Stage to the Center of the Scan (For Example At 0)
+
+`mov samplestage.x 0`
+
+## Align Stage in X Using Default Values
+
+`RE(align_x())` 
+
+![image](https://user-images.githubusercontent.com/48140482/83465940-29d3e600-a43b-11ea-8935-bd47925117a6.png)
+
+
+
+## Align Stage in X Using Customized Values 
+
+`RE(align_x(pos_start=-1, pos_stop=1, num_pts=61))` 
+
+![image](https://user-images.githubusercontent.com/48140482/83466627-48d37780-a43d-11ea-8026-6ee200723c86.png)
+![image](https://user-images.githubusercontent.com/48140482/83466628-4a04a480-a43d-11ea-95fe-d4d487782149.png)
+
+If the graph is not closed, the next scan will be plotted on top of the first one if the same motor is used.
+If the graph is closed, the next scan will automatically open a new graph.
+
+Use `align_x??` to show the source code including the full path and default values
+
+![image](https://user-images.githubusercontent.com/48140482/83466712-8d5f1300-a43d-11ea-9454-ea5ec79a6bba.png)
+
+## Align Stage in Z Using Default Values
+
+`RE(align_z())` 
+
+## Finish Alignment and Enter Acquisition Mode
+
+`post_align()` (Only once)
+
+
