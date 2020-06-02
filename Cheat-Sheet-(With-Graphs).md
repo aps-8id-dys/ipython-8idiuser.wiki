@@ -45,9 +45,13 @@ Use `align_x??` to show the source code including the full path and default valu
 
 `post_align()` (Only once)
 
-## Load Bluesky Plan for the User
+## Load Bluesky Plan
 
-`%run -m` (Run it every time `bp_${Name_of_User}.py` is changed)
+`%run -m bp_${Name_of_User}` (Run it every time `bp_${Name_of_User}.py` is changed)
 
 ![image](https://user-images.githubusercontent.com/48140482/83468107-6e628000-a441-11ea-94dc-4288dfc1b175.png)
+
+## Run the Scan Defined in the Bluesky Plan
+
+![image](https://user-images.githubusercontent.com/48140482/83468936-e16cf600-a443-11ea-82d1-a90cb49810a3.png)
 
