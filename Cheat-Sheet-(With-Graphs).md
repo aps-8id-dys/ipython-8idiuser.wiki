@@ -1,5 +1,7 @@
 ## Start Bluesky
 
+`cd ~/.ipython-bluesky/user/${Name_of_Cycle}/${Name_of_User_Data_Folder}/`
+
 `bluesky8IDI`
 
 ![image](https://user-images.githubusercontent.com/48140482/83467893-d49ad300-a440-11ea-924d-27f5740209c4.png)
@@ -43,4 +45,9 @@ Use `align_x??` to show the source code including the full path and default valu
 
 `post_align()` (Only once)
 
+## Load Bluesky Plan for the User
+
+`%run -m` (Run it every time `bp_${Name_of_User}.py` is changed)
+
+![image](https://user-images.githubusercontent.com/48140482/83468107-6e628000-a441-11ea-94dc-4288dfc1b175.png)
 
