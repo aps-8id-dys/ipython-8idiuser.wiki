@@ -9,7 +9,9 @@
 
 ## Enter Alignment Mode
 
-`pre_align()` (Only once)
+`pre_align()` 
+This command moves the pin diode into the beam. Needs to be done only once. 
+The diode is in front of the detector so make sure to run `post_align()` before using the detector.
 
 ## Move X Stage to the Center of the Scan (For Example At 0)
 
