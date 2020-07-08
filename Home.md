@@ -1,5 +1,5 @@
 
-To start Bluesky: open a Terminal, go to the folder that corresponds to the current cycle (e.g. for cycle 2020-2, go to `/home/beams/8IDIUSER/bluesky_data/2020/2020-2`), then type `bluesky8IDI` and hit Enter
+To start Bluesky: open a Terminal, go to the folder that corresponds to the current cycle (e.g. for cycle 2020-2, go to `/home/beams/8IDIUSER/bluesky_data/2020/2020-2`), then type `bluesky8IDI` and hit Enter.
 
 
 ### For Staff:
