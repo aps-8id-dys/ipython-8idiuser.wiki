@@ -1,10 +1,10 @@
 
-Put pind1 in the beam
+Put pind1 in the beam:
 ```
 RE(move_pind1_in())
 ```
 
-Move the beam splitter out of the beam <br/>
+Move the beam splitter out of the beam:
 ```
 mov si1.x 0.0
 movr diamond.x -1.0
@@ -16,6 +16,10 @@ mov si1.hgap 250
 mov si1.vgap 250 
 mov si1.hcen 0
 ```
+
+Scan white beam mirror in 8-ID-A:
+```
+RE(lup()
 
 
 
