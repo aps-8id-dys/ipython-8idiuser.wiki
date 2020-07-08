@@ -1,15 +1,21 @@
 
-Put pind1 in the beam. 
-`RE(move_pind1_in())`
+Put pind1 in the beam
+```
+RE(move_pind1_in())
+```
 
-Move the beam splitter out of the beam. 
-`mov si1.x 0.0`. 
-`movr diamond.x -1.0`
+Move the beam splitter out of the beam <br/>
+```
+mov si1.x 0.0
+movr diamond.x -1.0
+```
 
-Open up si1 and move to center so that full beam comes through. 
-`mov si1.hgap 250`. 
-`mov si1.vgap 250`. 
-`mov si1.hcen 0`. 
+Open up si1 and move to center so that full beam comes through:
+```
+mov si1.hgap 250
+mov si1.vgap 250 
+mov si1.hcen 0
+```
 
 
 
