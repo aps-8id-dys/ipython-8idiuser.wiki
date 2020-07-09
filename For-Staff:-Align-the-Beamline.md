@@ -23,5 +23,6 @@ scaler1.preset_time.put(1)
 RE(lup(pind1,foemirror.theta,-30,30,30))
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87002270-dc0b7580-c17e-11ea-98ef-d3b41a764710.png" width="400">
+
 Notice that moving the soft motor by less than 1 microrad may cause the real motor to jam. Don't adjust the motor position if it's off by less than one step.
 
