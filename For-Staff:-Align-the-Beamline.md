@@ -19,6 +19,7 @@ mov si1.hcen 0
 
 Scan white beam mirror in 8-ID-A:
 ```
+scaler1.preset_time.put(1) 
 RE(lup(pind1,foemirror_theta,-30,30,30))
 ```
 
