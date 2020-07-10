@@ -70,7 +70,7 @@ RE(lup(pind2,si2.hcen,-100,100,41))
 RE(lup(pind2,si2.vcen,-100,100,41))
 RE(move_pind2_out())
 ```
-<img src="https://user-images.githubusercontent.com/48140482/87114402-1d129100-c236-11ea-9fc8-c788d467d35a.png" width="600">
+<img src="https://user-images.githubusercontent.com/48140482/87114984-a37ba280-c237-11ea-90fc-3a885574ad57.png" width="600">
 
 
 
