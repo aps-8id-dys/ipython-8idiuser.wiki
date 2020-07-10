@@ -108,6 +108,7 @@ scaler1.preset_time.put(1.0)
 ct
 flux(pind4,3.6*$result_from_ct)/1e10
 RE(move_pind4_out())
+scaler1.preset_time.put(0.1)
 ```
 
 
