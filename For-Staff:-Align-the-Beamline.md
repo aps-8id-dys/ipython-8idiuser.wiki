@@ -1,5 +1,5 @@
 
-# Align from 8-ID-A to 8-ID-D
+## Align from 8-ID-A to 8-ID-D
 
 Put pind1 in the beam:
 ```
@@ -52,7 +52,12 @@ mov si1.hgap 60
 mov si1.vgap 60
 ```
 
-# Align in 8-ID-I
+## Align in 8-ID-I
 
 
+The size of si2 gaps for typical 1D focusing condition is 120 (V) x 20 (H)
+```
+mov si2.hgap 20
+mov si2.vgap 120
+```
 
