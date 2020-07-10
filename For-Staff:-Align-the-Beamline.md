@@ -62,7 +62,7 @@ The size of si2 gaps for typical CRL 1D focusing condition is 120 (V) x 20 (H):
 mov si2.hgap 20
 mov si2.vgap 120
 ```
-\
+
 
 Align si2.hcen and si2.vcen:
 ```
@@ -72,7 +72,8 @@ RE(lup(pind2,si2.vcen,-100,100,41))
 RE(move_pind2_out())
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87114984-a37ba280-c237-11ea-90fc-3a885574ad57.png" width="1000">
-\
+{empty} +
+
 
 Align si4.hcen and si4.vcen:
 ```
@@ -87,7 +88,8 @@ RE(lup(pind4,si4.hcen,-100,100,41))
 RE(lup(pind4,si4.vcen,-100,100,41))
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87117120-513d8000-c23d-11ea-8043-5c9d4d8bef12.png" width="1000">
-\
+{empty} +
+
 
 Align si5.x and si5.z
 ```
