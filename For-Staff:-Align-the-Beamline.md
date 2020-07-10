@@ -26,13 +26,13 @@ RE(lup(pind1,foemirror.theta,-30,30,30))
 ### Warning! Use EPICS to Move `ta2fine`! Do NOT use Bluesky!
 ### Minimum Step Size 2 microrad
 
-Set scaler count time to 1 s and check flux on pind1
+Set scaler count time to 1 s and check flux on pind1:
+(The flux should be 1.0e12 ~ 1.6e12 photon per second)
 ```
 scaler1.preset_time.put(1) 
 ct 
 flux(pind1, $result_from_ct)
 ```
-The flux should be 1.0e12 ~ 1.6e12 photon per second
 
 Offset si1 from center of the beam to avoid scattering from the edge of beam splitter:
 ```
