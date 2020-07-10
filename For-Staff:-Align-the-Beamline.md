@@ -73,7 +73,16 @@ RE(move_pind2_out())
 <img src="https://user-images.githubusercontent.com/48140482/87114984-a37ba280-c237-11ea-90fc-3a885574ad57.png" width="1000">
 
 
+Align si4.hcen and si4.vcen:
+```
+RE(move_pind4_in())
 
+mov si5.hgap 10000
+mov si5.vgap 10000
+
+RE(lup(pind4,si2.hcen,-100,100,41))
+RE(lup(pind4,si2.vcen,-100,100,41))
+```
 
 
 
