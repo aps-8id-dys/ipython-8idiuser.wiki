@@ -30,6 +30,26 @@ Set scaler count time to 1 s and check flux on pind1
 ```
 scaler1.preset_time.put(1) 
 ct 
-flux(pind1, $count_rate)
+flux(pind1, $result_from_ct)
 ```
-The flux should be 1.0 ~ 1.6x10^12 photon per second
+The flux should be 1.0e12 ~ 1.6e12 photon per second
+
+Offset si1 from center of the beam to avoid scattering from the edge of beam splitter:
+```
+mov si1.x 0.2
+```
+
+Move the beam splitter back:
+```
+movr diamond.x 1.0
+```
+
+Set si1 to the right size:
+```
+mov si1.hgap 60
+mov si1.vgap 60
+```
+
+
+
+
