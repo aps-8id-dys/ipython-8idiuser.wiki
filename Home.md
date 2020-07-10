@@ -5,6 +5,6 @@ To start Bluesky: open a Terminal, go to the folder that corresponds to the curr
 ### For Staff:
 
 * [Beamline Alignment (Start of the Week)](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Staff:-Beamline-Alignment-(Start-of-the-Week))
-* [Beamline Alignment (Start of the Cycle)](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Staff:-Beamline-Alignment-(Start-of-the-Week))
+* [Beamline Alignment (Start of the Cycle)](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Staff:-Beamline-Alignment-(Start-of-the-Cycle))
 
 ### For Users:
