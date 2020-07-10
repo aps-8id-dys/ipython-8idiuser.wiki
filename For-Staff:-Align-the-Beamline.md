@@ -101,11 +101,12 @@ RE(lup(pind4,si5.z,-0.1,0.1,41))
 
 
 Check flux on `pind4` and conclude the alignment:
+
 (With 1D focusing the flux should be ~ 1.2e10. Don't forget the ~ 3.6 factor from `att 2`)
 ```
 scaler1.preset_time.put(1.0)
 ct
-flux(pind4,$result_from_ct)/1e10
+flux(pind4,3.6*$result_from_ct)/1e10
 RE(move_pind4_out())
 ```
 
