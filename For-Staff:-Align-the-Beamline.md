@@ -80,9 +80,11 @@ RE(move_pind4_in())
 mov si5.hgap 10000
 mov si5.vgap 10000
 
-RE(lup(pind4,si2.hcen,-100,100,41))
-RE(lup(pind4,si2.vcen,-100,100,41))
+mov att 2
+
+RE(lup(pind4,si4.hcen,-100,100,41))
+RE(lup(pind4,si4.vcen,-100,100,41))
 ```
 
-
+<img src="https://user-images.githubusercontent.com/48140482/87117120-513d8000-c23d-11ea-8043-5c9d4d8bef12.png" width="1000">
 
