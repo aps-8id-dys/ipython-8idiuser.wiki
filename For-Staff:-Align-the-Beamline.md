@@ -34,7 +34,9 @@ Set scaler count time to 1 s and check flux on pind1:
 scaler1.preset_time.put(1) 
 ct 
 flux(pind1, $result_from_ct)
+scaler1.preset_time.put(0.1) 
 ```
+
 
 Offset si1 from center of the beam to avoid scattering from the edge of beam splitter:
 ```
@@ -55,9 +57,23 @@ mov si1.vgap 60
 ## Align in 8-ID-I
 
 
-The size of si2 gaps for typical 1D focusing condition is 120 (V) x 20 (H)
+The size of si2 gaps for typical CRL 1D focusing condition is 120 (V) x 20 (H):
 ```
 mov si2.hgap 20
 mov si2.vgap 120
 ```
+
+Align si2.hcen and si2.vcen:
+```
+RE(move_pind2_in())
+RE(lup(pind2,si2.hcen,-100,100,41))
+RE(lup(pind2,si2.vcen,-100,100,41))
+RE(move_pind2_out())
+```
+<img src="https://user-images.githubusercontent.com/48140482/87114402-1d129100-c236-11ea-9fc8-c788d467d35a.png" width="600">
+
+
+
+
+
 
