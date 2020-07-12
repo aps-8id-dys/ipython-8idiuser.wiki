@@ -41,6 +41,7 @@ scaler1.preset_time.put(0.1)
 Offset si1 from center of the beam to avoid scattering from the edge of beam splitter:
 ```
 mov si1.x 0.2
+mov si1.hcen 50
 ```
 
 Move the beam splitter back:
