@@ -52,7 +52,7 @@ movr diamond.x 1.0
 Set si1 to the right size:
 ```
 mov si1.hgap 60
-mov si1.vgap 60
+mov si1.vgap 150
 ```
 
 ## Align in 8-ID-I
