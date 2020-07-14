@@ -50,6 +50,7 @@ movr diamond.x 1.0
 ```
 
 Set si1 to the right size:
+(For 1D focusing, set `si1.vgap` to 150)
 ```
 mov si1.hgap 60
 mov si1.vgap 150
