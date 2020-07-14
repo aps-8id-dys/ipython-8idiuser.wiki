@@ -54,6 +54,7 @@ Set si1 to the right size:
 ```
 mov si1.hgap 60
 mov si1.vgap 150
+
 ```
 
 ## Align in 8-ID-I
@@ -63,6 +64,7 @@ The size of si2 gaps for typical CRL 1D focusing condition is 120 (V) x 20 (H):
 ```
 mov si2.hgap 20
 mov si2.vgap 120
+RE(move_pind1_out())
 ```
 
 
