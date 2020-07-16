@@ -98,8 +98,8 @@ Align si5.x and si5.z
 mov si5.hgap 60
 mov si5.vgap 80
 
-RE(lup(pind4,si5.x,-0.1,0.1,41))
-RE(lup(pind4,si5.z,-0.1,0.1,41))
+RE(lup(pind4,si5.x,-0.1,0.1,41,0.1))
+RE(lup(pind4,si5.z,-0.1,0.1,41,0.1))
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87117812-1b999680-c23f-11ea-84c4-ad3a0e4e919f.png" width="1000"><br>
 
