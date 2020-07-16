@@ -68,7 +68,6 @@ mov si2.hgap 20
 mov si2.vgap 120
 ```
 
-
 Align si2.hcen and si2.vcen:
 ```
 RE(move_pind2_in())
