@@ -80,7 +80,7 @@ RE(move_pind2_out())
 
 Align si4.hcen and si4.vcen (si4.hgap = 60 μm, si4.vgap = 80 μm):
 ```
-RE(move_pind4_in())
+RE(move_pind4z_in())
 
 mov si5.hgap 5000
 mov si5.vgap 5000
@@ -116,7 +116,7 @@ RE(bb())
 
 flux(pind4,3.6*$result_from_ct)/1e10
 
-RE(move_pind4_out())
+RE(move_pind4z_out())
 ```
 
 
