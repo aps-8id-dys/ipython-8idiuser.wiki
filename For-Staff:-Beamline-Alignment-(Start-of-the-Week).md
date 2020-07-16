@@ -106,7 +106,8 @@ RE(lup(pind4,si5.z,-0.1,0.1,41,0.1))
 
 Check flux on `pind4` and conclude the alignment:
 
-(With 1D focusing the flux should be ~ 1.2e10. Don't forget the ~ 3.6 factor from `att 2`)
+(With 1D focusing the flux should be ~ 1.2e10 in air, and 2.2e10 in full vacuum. 10% variation should be normal. 
+Don't forget the ~ 3.6 factor from `att 2`)
 ```
 scaler1.preset_time.put(1.0)
 RE(sb())
