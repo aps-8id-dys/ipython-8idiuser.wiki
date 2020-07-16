@@ -90,7 +90,7 @@ mov att 2
 RE(lup(pind4,si4.hcen,-100,100,41))
 RE(lup(pind4,si4.vcen,-100,100,41))
 ```
-<img src="https://user-images.githubusercontent.com/48140482/87117120-513d8000-c23d-11ea-8043-5c9d4d8bef12.png" width="1000"><br>
+<img src="https://user-images.githubusercontent.com/48140482/87622937-dadfc880-c6e9-11ea-82d4-fdad593c23df.png" width="1000"><br>
 
 
 Align si5.x and si5.z
