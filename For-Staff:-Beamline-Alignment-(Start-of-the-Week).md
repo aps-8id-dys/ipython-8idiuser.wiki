@@ -101,7 +101,7 @@ mov si5.vgap 80
 RE(lup(pind4,si5.x,-0.1,0.1,41,0.1))
 RE(lup(pind4,si5.z,-0.1,0.1,41,0.1))
 ```
-<img src="https://user-images.githubusercontent.com/48140482/87117812-1b999680-c23f-11ea-84c4-ad3a0e4e919f.png" width="1000"><br>
+<img src="https://user-images.githubusercontent.com/48140482/87624764-2300ea00-c6ee-11ea-9b30-5637045da02b.png" width="1000"><br>
 
 
 Check flux on `pind4` and conclude the alignment:
