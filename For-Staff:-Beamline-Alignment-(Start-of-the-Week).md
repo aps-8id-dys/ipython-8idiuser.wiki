@@ -116,7 +116,6 @@ RE(bb())
 
 flux(pind4,3.6*$result_from_ct)/1e10
 
-scaler1.preset_time.put(0.1)
 RE(move_pind4_out())
 ```
 
