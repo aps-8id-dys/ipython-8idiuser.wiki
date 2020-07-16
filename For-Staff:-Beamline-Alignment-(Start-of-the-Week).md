@@ -1,9 +1,10 @@
 
 ## Align from 8-ID-A to 8-ID-D
 
-Put pind1 in the beam:
+Put pind1 in the beam and set count time in `ct` to 1 second:
 ```
 RE(move_pind1_in())
+scaler1.preset_time.put(1) 
 ```
 
 Move the beam splitter out of the beam:
@@ -21,7 +22,7 @@ mov si1.hcen 0
 
 Scan white beam mirror in 8-ID-A (set count time to 1 s):
 ```
-RE(lup(pind1,foemirror.theta,-30,30,30))
+RE(lup(pind1,foemirror.theta,-30,30,31,1))
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87002270-dc0b7580-c17e-11ea-98ef-d3b41a764710.png" width="600">
 
@@ -31,10 +32,8 @@ RE(lup(pind1,foemirror.theta,-30,30,30))
 Set scaler count time to 1 s and check flux on pind1:
 (The flux should be 1.0e12 ~ 1.6e12 photon per second)
 ```
-scaler1.preset_time.put(1) 
 ct 
 flux(pind1, $result_from_ct)
-scaler1.preset_time.put(0.1) 
 ```
 
 
@@ -74,8 +73,8 @@ mov si2.vgap 120
 Align si2.hcen and si2.vcen:
 ```
 RE(move_pind2_in())
-RE(lup(pind2,si2.hcen,-100,100,41))
-RE(lup(pind2,si2.vcen,-100,100,41))
+RE(lup(pind2,si2.hcen,-100,100,41,0.1))
+RE(lup(pind2,si2.vcen,-100,100,41,0.1))
 RE(move_pind2_out())
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87114984-a37ba280-c237-11ea-90fc-3a885574ad57.png" width="1000"><br>
