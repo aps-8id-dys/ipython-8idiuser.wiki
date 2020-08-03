@@ -19,14 +19,14 @@ qdo UserName_Lambda.do
 
 ## In Case You:
 ### Accidentally closed Matlab:
-Open a terminal, type `matlab`;<br>
-In the new Matlab window, type `specr`;<br>
-Look for spec file in `~/spec_data/2020/Aug2020`;<br>
+Open a terminal, type `matlab`;  
+In the new Matlab window, type `specr`;  
+Look for spec file in `~/spec_data/2020/Aug2020`;  
 
 ### Accidentally closed Spec:
 Open a terminal, type `spec8IDI`;
 
 ### Accidentally closed the editor on your macro:
-Open a terminal and go to: `~/batches/2020/Aug2020`;
-
-Run `gedit Name_of_the_macro.do`
+Open a terminal and go to: `~/batches/2020/Aug2020`;  
+Run `ls` to show all files in this folder;
+Run `gedit Name_of_the_macro.do` to display the macro in text editor
