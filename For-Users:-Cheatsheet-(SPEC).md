@@ -19,9 +19,9 @@ qdo UserName_Lambda.do
 
 ## In Case You:
 ### Accidentally closed Matlab:
-Open a terminal, type `matlab`;  
-In the new Matlab window, type `specr`;  
-Look for spec file in `~/spec_data/2020/Aug2020`;  
+Open a terminal, type `matlab`;<br>
+In the new Matlab window, type `specr`;<br>
+Look for spec file in `~/spec_data/2020/Aug2020`;<br>
 
 ### Accidentally closed Spec:
 Open a terminal, type `spec8IDI`;
