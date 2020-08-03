@@ -14,16 +14,17 @@ sb; lup samx -3 3 31 0.2; bb;
 qdo UserName_Lambda.do
 ```
 
+\newline
 
 ## In Case You:
-### Accidentally Closed Matlab:
+### Accidentally closed Matlab:
 Open a terminal, type `matlab`;
 
 In the new Matlab window, type `specr`
 
 Look for spec file in `~/spec_data/2020/Aug2020`
 
-### Accidentally Closed Spec:
+### Accidentally closed Spec:
 Open a terminal, type `spec8IDI`;
 
 ### Accidentally closed the editor on your macro:
