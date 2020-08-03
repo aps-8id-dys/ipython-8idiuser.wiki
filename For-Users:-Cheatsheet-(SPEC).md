@@ -14,9 +14,8 @@ sb; lup samx -3 3 31 0.2; bb;
 qdo UserName_Lambda.do
 ```
 
-
-
-
+<br>
+<br>
 
 ## In Case You:
 ### Accidentally closed Matlab:
