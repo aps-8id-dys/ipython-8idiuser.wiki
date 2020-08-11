@@ -72,7 +72,7 @@ Align si2.hcen and si2.vcen:
 ```
 RE(move_pind2_in())
 RE(lup(pind2,si2.hcen,-100,100,41,0.1))
-RE(lup(pind2,si2.vcen,-100,100,41,0.1))
+RE(lup(pind2,si2.vcen,-200,200,41,0.1))
 RE(move_pind2_out())
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87619892-d49a1e00-c6e2-11ea-9cd6-ab800c633b31.png" width="1000"><br>
