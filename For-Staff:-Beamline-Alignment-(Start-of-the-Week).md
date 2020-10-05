@@ -26,8 +26,7 @@ RE(lup(pind1,foemirror.theta,-30,30,31,1))
 ```
 <img src="https://user-images.githubusercontent.com/48140482/87002270-dc0b7580-c17e-11ea-98ef-d3b41a764710.png" width="600">
 
-### Warning! Use CaQtDM to Move `ta2fine`! Do NOT use Bluesky!
-### Minimum Step Size 2 microrad
+### Minimum Step Size 2 microrad for `foemirror.theta`
 
 Set scaler count time to 1 s and check flux on pind1:
 (The flux should be 1.0e12 ~ 1.6e12 photon per second)
