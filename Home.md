@@ -8,6 +8,6 @@ To start Bluesky: open a Terminal, go to the folder that corresponds to the curr
 * [Beamline Alignment (Start of the Cycle)](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Staff:-Beamline-Alignment-(Start-of-the-Cycle))
 
 ### For Users:
-* [Bluesky, Align and Acquire](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Users:-Sample-Alignment)
-* [Bluesky, Plot Scans](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Users:-Plot-Past-Scans)
-* [SPEC, Align and Acquire](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/For-Users:-Cheatsheet-(SPEC))
+* [Bluesky, Align and Acquire](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/Bluesky,-Align-and-Acquire)
+* [Bluesky, Plot Scans](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/Bluesky,-Plot-Scans)
+* [SPEC, Align and Acquire](https://github.com/aps-8id-dys/ipython-8idiuser/wiki/SPEC,-Align-and-Acquire)
