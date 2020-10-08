@@ -3,6 +3,11 @@
 pre_align
 ```
 
+### Move Sample Stage X to the Center:
+```
+umv samx 0
+```
+
 ### Align in x direction
 Open the shutter; scan `samx` from -3 mm to 3 mm relative to current position; close the shutter
 ```
