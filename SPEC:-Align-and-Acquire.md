@@ -7,6 +7,7 @@ pre_align
 ```
 umv samx 0
 ```
+You can find out current position of `samx` via `wm samx`.  
 
 ### Align in x direction
 Open the shutter;   
