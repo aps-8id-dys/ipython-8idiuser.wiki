@@ -16,6 +16,12 @@ Close the shutter.
 sb; lup samx -4 4 81 0.1; bb;
 ```
 
+### Enter acquisition mode:
+```
+post_align
+```
+
+
 ### Run your scan macro
 ```
 qdo UserName_Lambda.do
