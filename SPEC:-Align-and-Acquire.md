@@ -9,7 +9,9 @@ umv samx 0
 ```
 
 ### Align in x direction
-Open the shutter; scan `samx` from -3 mm to 3 mm relative to current position; close the shutter
+Open the shutter; 
+Scan `samx` from -4 mm to 4 mm relative to current position, 81 steps total and 0.1 exposure time per step; 
+Close the shutter
 ```
 sb; lup samx -4 4 81 0.1; bb;
 ```
