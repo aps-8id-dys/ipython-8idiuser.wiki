@@ -11,7 +11,7 @@ umv samx 0
 ### Align in x direction
 Open the shutter; scan `samx` from -3 mm to 3 mm relative to current position; close the shutter
 ```
-sb; lup samx -3 3 31 0.2; bb;
+sb; lup samx -4 4 81 0.1; bb;
 ```
 
 ### Run your scan macro
