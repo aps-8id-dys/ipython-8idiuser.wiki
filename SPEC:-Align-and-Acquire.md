@@ -9,7 +9,8 @@ pre_align
 ```
 select_SAMPLE1
 ```
-There are 9 chambers in total. To move to chamber 1, do: 
+There are 9 chambers in total.
+
 <br>
 
 
