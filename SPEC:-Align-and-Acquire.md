@@ -3,6 +3,13 @@
 pre_align
 ```
 
+### Move selected sample chamber (e.g. sample chamber 1) into the beam:
+```
+select_SAMPLE1
+```
+There are 9 chambers in total.
+
+
 ### Move Sample Stage X to the Center:
 ```
 umv samx 0
@@ -17,6 +24,15 @@ Close the shutter.
 sb; lup samx -4 4 81 0.1; bb;
 ```
 
+### Align in z direction:
+Same as `samx`, but change `samx` to `samz`
+```
+umv samz 0; 
+sb; lup samz -4 4 81 0.1; bb;
+```
+Note down the boundary and center position at each sample chamber.
+
+
 ### Enter acquisition mode:
 ```
 post_align
@@ -25,7 +41,7 @@ post_align
 
 ### Run your scan macro
 ```
-qdo UserName_Lambda.do
+qdo UserName.do
 ```
 
 <br>
