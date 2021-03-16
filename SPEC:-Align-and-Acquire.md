@@ -37,15 +37,15 @@ Same as `samx`, but change `samx` to `samz`
 umv samz 0; 
 sb; lup samz -4 4 81 0.1; bb;
 ```
-Note down the boundary and center position at each sample chamber.
+Note down the boundary and center position at each sample chamber.  
 <br>
+
 
 ### Enter acquisition mode:
 ```
 post_align
 ```
 <br>
-
 
 
 ### Run your scan macro
