@@ -2,12 +2,18 @@
 ```
 pre_align
 ```
+<br>
+<br>
 
 ### Move selected sample chamber into the beam:
-There are 9 chambers in total. To move to chamber 1, do: 
 ```
 select_SAMPLE1
 ```
+There are 9 chambers in total. To move to chamber 1, do: 
+
+<br>
+<br>
+
 
 ### Move Sample Stage X to the Center:
 ```
