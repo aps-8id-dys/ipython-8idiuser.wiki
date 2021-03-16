@@ -1,4 +1,4 @@
-### - Enter alignment mode:
+### *Enter alignment mode:
 ```
 pre_align
 ```
