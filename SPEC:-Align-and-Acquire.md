@@ -1,11 +1,11 @@
-* Enter alignment mode:
+### * Enter alignment mode:
 ```
 pre_align
 ```
 <br>
 
 
-### Move selected sample chamber into the beam:
+* Move selected sample chamber into the beam:
 ```
 select_SAMPLE1
 ```
@@ -14,7 +14,7 @@ There are 9 chambers in total.
 <br>
 
 
-### Move Sample Stage X to the Center:
+* Move Sample Stage X to the Center:
 ```
 umv samx 0
 ```
