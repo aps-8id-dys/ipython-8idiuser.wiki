@@ -3,15 +3,13 @@
 pre_align
 ```
 <br>
-<br>
+
 
 ### Move selected sample chamber into the beam:
 ```
 select_SAMPLE1
 ```
 There are 9 chambers in total. To move to chamber 1, do: 
-
-<br>
 <br>
 
 
@@ -19,6 +17,7 @@ There are 9 chambers in total. To move to chamber 1, do:
 ```
 umv samx 0
 ```
+<br>
 
 ### Align in x direction
 Open the shutter;   
@@ -27,6 +26,7 @@ Close the shutter.
 ```
 sb; lup samx -4 4 81 0.1; bb;
 ```
+<br>
 
 ### Align in z direction:
 Same as `samx`, but change `samx` to `samz`
@@ -35,13 +35,13 @@ umv samz 0;
 sb; lup samz -4 4 81 0.1; bb;
 ```
 Note down the boundary and center position at each sample chamber.
-
+<br>
 
 ### Enter acquisition mode:
 ```
 post_align
 ```
-
+<br>
 
 ### Run your scan macro
 ```
