@@ -3,18 +3,16 @@
 pre_align
 ```
 
-### Move selected sample chamber (e.g. sample chamber 1) into the beam:
+### Move selected sample chamber into the beam:
+There are 9 chambers in total. To move to chamber 1, do: 
 ```
 select_SAMPLE1
 ```
-There are 9 chambers in total.
-
 
 ### Move Sample Stage X to the Center:
 ```
 umv samx 0
 ```
-You can find out current position of `samx` via `wm samx`.  
 
 ### Align in x direction
 Open the shutter;   
