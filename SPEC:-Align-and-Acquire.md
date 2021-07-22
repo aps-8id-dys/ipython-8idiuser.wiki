@@ -26,7 +26,7 @@ Open the shutter;
 Scan `samx` from -4 mm to 4 mm relative to current position, 81 steps and 0.1 s exposure per step;   
 Close the shutter.
 ```
-sb; lup samx -4 4 81 0.1; bb;
+sb; lup samx -3 3 61 0.1; bb;
 ```
 <br>
 
@@ -35,7 +35,7 @@ sb; lup samx -4 4 81 0.1; bb;
 Same as `samx`, but change `samx` to `samz`
 ```
 umv samz 0; 
-sb; lup samz -4 4 81 0.1; bb;
+sb; lup samz -2 2 41 0.1; bb;
 ```
 Note down the boundary and center position at each sample chamber.  
 <br>
