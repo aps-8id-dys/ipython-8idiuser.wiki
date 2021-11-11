@@ -16,8 +16,7 @@ There are 9 chambers in total.
 
 * ### Move Sample Stage X and Z to the Center:
 ```
-umv samx 0
-umv samz 0
+umv samx 0; umv samz 0
 ```
 <br>
 
