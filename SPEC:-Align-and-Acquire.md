@@ -14,9 +14,10 @@ There are 9 chambers in total.
 <br>
 
 
-* ### Move Sample Stage X to the Center:
+* ### Move Sample Stage X and Z to the Center:
 ```
 umv samx 0
+umv samz 0
 ```
 <br>
 
@@ -34,7 +35,6 @@ sb; lup samx -3 3 61 0.1; bb;
 * ### Align in z direction:
 Same as `samx`, but change `samx` to `samz`
 ```
-umv samz 0; 
 sb; lup samz -2 2 41 0.1; bb;
 ```
 Note down the boundary and center position at each sample chamber.  
